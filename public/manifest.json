@@ -1,11 +1,11 @@
 {
-  "name": "Bitsacco Education Hub",
-  "short_name": "Bitsacco",
-  "description": "Financial literacy education platform with gamified learning",
+  "name": "Bitcoin Education Hub",
+  "short_name": "Bitcoin Edu",
+  "description": "Comprehensive Bitcoin learning platform from beginner to expert",
   "start_url": "/Bitsacco-Education-Hub/",
   "display": "standalone",
   "background_color": "#1f2937",
-  "theme_color": "#3b82f6",
+  "theme_color": "#f97316",
   "orientation": "portrait-primary",
   "icons": [
     {

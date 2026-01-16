@@ -1,5 +1,12 @@
 // User Data Management System for Real Financial Data
-import { FinancialGoal } from '../types/dashboard';
+// Dashboard types removed - using local type definition
+interface FinancialGoal {
+  id: string;
+  name: string;
+  targetAmount: number;
+  currentAmount: number;
+  targetDate: string;
+}
 import { logger } from './logger';
 
 export interface UserFinancialData {

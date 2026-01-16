@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bitsacco-v1.0.0';
+const CACHE_NAME = 'bitcoin-education-hub-v1.0.0';
 const urlsToCache = [
   '/Bitsacco-Education-Hub/',
   '/Bitsacco-Education-Hub/index.html',
@@ -7,12 +7,12 @@ const urlsToCache = [
   '/Bitsacco-Education-Hub/manifest.json'
 ];
 
-// Install event - cache resources
+// Install event - cache resources for offline learning
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then((cache) => {
-        console.log('Opened cache');
+        console.log('Bitcoin Education Hub: Cache opened');
         return cache.addAll(urlsToCache);
       })
   );

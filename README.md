@@ -1,30 +1,47 @@
-# 🔥 Bitsacco Ember Hub - Gamified Bitcoin Savings Platform
+# 🎓 Bitcoin Education Hub
 
-A modern, interactive web application that gamifies Bitcoin savings and education through engaging mini-games and educational content.
+A comprehensive, structured Bitcoin learning platform that takes you from complete beginner to expert developer through progressive learning paths.
 
-## 🎮 Features
+## ✨ Features
 
 ### Core Functionality
-- **Gamified Savings**: Earn KES through various mini-games
-- **Educational Games**: Learn Bitcoin through Privacy Jenga
-- **Progress Tracking**: Monitor your savings progress with visual indicators
-- **Cooldown System**: Balanced gameplay with 5-minute cooldowns
+- **Progressive Learning Paths**: Four structured tracks from Foundations to Lightning Network
+- **Progress Tracking**: localStorage-based progress tracking with auto-save
+- **Lesson Completion**: Mark lessons as complete and track your learning journey
+- **Bookmarks**: Save lessons for later reference
+- **Resume Learning**: Pick up exactly where you left off
+- **Visual Progress Indicators**: See your progress at track, module, and lesson levels
+- **Time Tracking**: Monitor how long you spend learning
+- **Export/Import**: Backup and restore your progress
 - **Responsive Design**: Works seamlessly on desktop and mobile devices
 
-### Games Available
+### Learning Tracks
 
-#### Savings Games
-- 🎲 **Roll Dice**: Roll a dice and earn 5-30 KES
-- ✉️ **Draw Envelope**: Draw an envelope and earn 10-100 KES
-- 🎥 **Watch Video**: Watch Bitcoin videos and earn 25-250 KES
+#### 🔶 Bitcoin Foundations (Beginner - 12+ hours)
+- History, economics, and philosophy behind Bitcoin
+- Perfect for newcomers to Bitcoin
+- 4 comprehensive modules with multiple lessons each
 
-#### Educational Games
-- 🧩 **Privacy Jenga**: Learn about Bitcoin privacy through Jenga
+#### 💻 Bitcoin Protocol (Intermediate - 24+ hours)
+- Deep technical understanding of how Bitcoin works
+- Transactions, cryptography, blockchain, mining, and nodes
+- Requires Bitcoin Foundations completion
 
-### Education Center
-- 📚 **Bitcoin Basics**: Fundamental Bitcoin concepts
-- 💰 **Savings Strategies**: Effective Bitcoin saving methods
-- 🔒 **Privacy & Security**: Bitcoin privacy and security best practices
+#### ⚡ Bitcoin Development (Advanced - 32+ hours)
+- Build applications and tools on Bitcoin
+- Bitcoin Script, wallet development, APIs, and security
+- Requires Bitcoin Protocol completion
+
+#### ⚡ Lightning Network (Expert - 28+ hours)
+- Master Layer 2 scaling and payment channels
+- Channel management, routing, and watchtowers
+- Requires Bitcoin Development completion
+
+### Resource Library
+- 100+ curated Bitcoin learning resources
+- Books, courses, videos, podcasts, and tools
+- Organized by category and difficulty level
+- Mix of free and premium content
 
 ## 🚀 Getting Started
 
@@ -36,8 +53,8 @@ A modern, interactive web application that gamifies Bitcoin savings and educatio
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/bitsacco-game-hub.git
-   cd bitsacco-game-hub
+   git clone https://github.com/comwanga/Bitsacco-Education-Hub.git
+   cd Bitsacco-Education-Hub
    ```
 
 2. **Install dependencies**
@@ -51,7 +68,7 @@ A modern, interactive web application that gamifies Bitcoin savings and educatio
    ```
 
 4. **Open your browser**
-   Navigate to `http://localhost:3002`
+   Navigate to `http://localhost:3000`
 
 ### Build for Production
 
@@ -67,7 +84,8 @@ The built files will be in the `dist` directory.
 - **Frontend**: React 18 with TypeScript
 - **Styling**: Tailwind CSS with custom design system
 - **Animations**: Framer Motion
-- **State Management**: Zustand with persistence
+- **State Management**: React Context API
+- **Storage**: localStorage for progress persistence
 - **Build Tool**: Vite
 - **Icons**: Lucide React
 
@@ -75,88 +93,110 @@ The built files will be in the `dist` directory.
 ```
 src/
 ├── components/          # React components
-│   ├── games/          # Game-specific components
-│   ├── ui/             # Reusable UI components
+│   ├── bitcoin/        # Bitcoin education components
+│   ├── resources/      # Resource library
+│   ├── ui/             # Reusable UI components (Breadcrumbs, etc.)
 │   └── ...
-├── games/              # Game implementations
-│   ├── savings/        # Savings games
-│   └── educational/    # Educational games
-├── store/              # State management
 ├── types/              # TypeScript type definitions
+│   └── progress.ts     # Progress tracking types
 ├── utils/              # Utility functions
+│   └── progressManager.ts  # localStorage progress management
 └── styles.css          # Global styles
 ```
 
-### Key Components
+### Key Features
 
-#### State Management
-- **GameStore**: Manages game state, progress, and cooldowns
-- **Persistence**: Automatic state persistence using localStorage
+#### Progress Tracking System
+- **ProgressManager**: localStorage-based persistence with auto-save
+- **ProgressContext**: React Context for global progress state
+- **Auto-Save**: Debounced saves every 500ms to prevent data loss
+- **Export/Import**: JSON-based backup and restore functionality
 
-#### Game System
-- **Cooldown Management**: 5-minute cooldowns for savings games
-- **Reward System**: Configurable KES rewards for each game
-- **Progress Tracking**: Real-time savings progress updates
+#### Course Content
+- **Structured Curriculum**: Progressive learning from beginner to expert
+- **Rich Content**: Markdown-based lessons with resources
+- **Multiple Formats**: Articles, videos, tutorials, and interactive content
+- **Difficulty Levels**: Clear difficulty indicators for each lesson
 
-## 🎯 Game Mechanics
+#### User Experience
+- **Breadcrumb Navigation**: Always know where you are in the curriculum
+- **Visual Progress**: Progress bars at every level (lesson, module, track)
+- **Resume Learning**: Instantly continue from your last lesson
+- **Bookmarks**: Save important lessons for quick access
 
-### Savings Games
-- Each game has a 5-minute cooldown after completion
-- Rewards are calculated based on game-specific algorithms
-- Progress is automatically saved and persisted
+## 📚 Learning Journey
 
-### Educational Games
-- No cooldowns - play anytime
-- Integrated iframe games for immersive experience
-- Focus on Bitcoin education and privacy
+### How to Use
 
-### Progress System
-- Monthly savings goals with visual progress bars
-- Streak tracking for consistent engagement
-- Milestone achievements and badges
+1. **Start with Foundations**: Begin with the Bitcoin Foundations track
+2. **Complete Lessons**: Read through each lesson and complete it when done
+3. **Track Progress**: Watch your progress grow across modules and tracks
+4. **Bookmark Resources**: Save important lessons for later reference
+5. **Advance Gradually**: Each track builds on the previous one
+
+### Progress Tracking
+
+- **Lessons**: Individual lesson completion status
+- **Modules**: Percentage of lessons completed in each module
+- **Tracks**: Overall progress across all modules in a track
+- **Stats**: Total lessons completed, hours learned, certificates earned
 
 ## 🎨 Design System
 
 ### Color Palette
-- **Primary**: Orange (#f97316) to Red (#ef4444) gradient
-- **Secondary**: Blue (#3b82f6) for education center
+- **Primary**: Orange (#f97316) gradient theme
+- **Track Colors**: Unique gradients for each learning track
 - **Background**: Dark gray gradient (#111827 to #1f2937)
-- **Accent**: Green (#10b981) for success states
+- **Success**: Green (#10b981) for completion states
 
 ### Typography
-- **Headings**: Bold, gradient text with custom fonts
+- **Headings**: Bold, gradient text effects
 - **Body**: Clean, readable text with proper contrast
-- **Interactive**: Hover effects and smooth transitions
+- **Code**: Monospace font for technical content
 
 ### Animations
-- **Page Transitions**: Smooth fade and slide animations
-- **Game Interactions**: Scale and bounce effects
-- **Progress Updates**: Animated progress bars and counters
+- **Page Transitions**: Smooth fade and slide effects
+- **Progress Bars**: Animated width transitions
+- **Hover States**: Interactive feedback on all clickable elements
 
 ## 🔧 Configuration
 
-### Environment Variables
-Create a `.env` file in the root directory:
+### localStorage Schema
 
-```env
-VITE_APP_TITLE=Bitsacco Ember Hub
-VITE_APP_VERSION=1.0.0
-```
-
-### Game Configuration
-Game rewards and cooldowns can be configured in `src/store/gameStore.ts`:
+The app stores progress data in localStorage:
 
 ```typescript
-const GAME_REWARDS = {
-  rollDice: { min: 5, max: 30 },
-  drawEnvelope: { min: 10, max: 100 },
-  // ... other games
-};
-
-const COOLDOWN_DURATION = 5 * 60 * 1000; // 5 minutes
+{
+  userId: string;
+  lessons: {
+    [lessonKey: string]: {
+      completed: boolean;
+      completedAt: number;
+      timeSpent: number;
+      bookmarked: boolean;
+    }
+  };
+  currentLesson: { trackId, moduleId, lessonId };
+  totalLessonsCompleted: number;
+  totalTimeSpent: number;
+  certificates: string[];
+}
 ```
 
+### Progress Data Management
+
+- **Auto-Save**: Changes save automatically with 500ms debounce
+- **Version Control**: Built-in version migration support
+- **Quota Management**: Handles localStorage quota exceeded errors
+- **Export**: Download progress as JSON file
+- **Import**: Restore progress from JSON backup
+
 ## 🚀 Deployment
+
+### GitHub Pages
+```bash
+npm run deploy
+```
 
 ### Vercel (Recommended)
 1. Connect your GitHub repository to Vercel
@@ -171,11 +211,6 @@ const COOLDOWN_DURATION = 5 * 60 * 1000; // 5 minutes
 3. Set publish directory: `dist`
 4. Deploy
 
-### Manual Deployment
-1. Build the project: `npm run build`
-2. Upload the `dist` folder to your web server
-3. Configure your server to serve `index.html` for all routes
-
 ## 🧪 Testing
 
 ### Development Testing
@@ -183,7 +218,10 @@ const COOLDOWN_DURATION = 5 * 60 * 1000; // 5 minutes
 # Run development server
 npm run dev
 
-# Build for testing
+# Type checking
+npm run type-check
+
+# Build for production
 npm run build
 
 # Preview production build
@@ -192,16 +230,18 @@ npm run preview
 
 ### Browser Testing
 - Test on Chrome, Firefox, Safari, and Edge
-- Test responsive design on mobile devices
-- Verify all game mechanics work correctly
-- Check cooldown system functionality
+- Test responsive design on mobile and tablet
+- Verify progress tracking persists correctly
+- Check localStorage quota handling
+- Test export/import functionality
 
-## 🔒 Security Considerations
+## 🔒 Privacy & Data
 
-- All game data is stored locally in the browser
-- No sensitive information is transmitted
-- Educational content is loaded from trusted sources
-- Input validation on all user interactions
+- All progress data is stored locally in your browser (localStorage)
+- No user data is transmitted to external servers
+- No tracking or analytics (privacy-first)
+- Educational content loaded from trusted sources
+- Export your progress anytime as JSON backup
 
 ## 📱 Browser Support
 
@@ -209,6 +249,7 @@ npm run preview
 - Firefox 88+
 - Safari 14+
 - Edge 90+
+- Mobile browsers with modern JavaScript support
 
 ## 🤝 Contributing
 
@@ -221,10 +262,22 @@ npm run preview
 
 ### Development Guidelines
 - Follow TypeScript best practices
-- Use consistent code formatting
+- Use consistent code formatting (Prettier)
 - Add proper error handling
-- Test all game mechanics
-- Ensure responsive design
+- Ensure responsive design works on all screen sizes
+- Test localStorage persistence
+- Update documentation for new features
+
+## 🗺️ Roadmap
+
+- [x] Progress tracking system with localStorage
+- [x] Lesson completion and bookmarks
+- [x] Resume learning functionality
+- [ ] Complete all lesson content (15+ lessons per track)
+- [ ] Quiz system for knowledge validation
+- [ ] Certificate generation upon track completion
+- [ ] Community features and discussions
+- [ ] Mobile app (React Native)
 
 ## 📄 License
 
@@ -232,12 +285,22 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgments
 
-- Bitcoin community for educational content
-- Framer Motion for smooth animations
+- Bitcoin community for educational resources and content
+- Open-source contributors worldwide
+- Framer Motion for beautiful animations
 - Tailwind CSS for the design system
-- Vite for the build tooling
+- Vite for lightning-fast development
 
 ## 📞 Support
+
+For questions, issues, or suggestions:
+- Open an issue on GitHub
+- Check existing documentation
+- Review closed issues for solutions
+
+---
+
+**Built with ❤️ for the Bitcoin education community**
 
 For support and questions:
 - Create an issue on GitHub
